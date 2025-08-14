@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #424551;
+    transition: 1s;
+}
+
+
+header nav ul li a:hover {
+    color: #FF5A30;
+    font-size: 20px;
+}
+
+
+
+.miniInformation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dfLogo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.dfLogo i {
+    font-size: 30px;
+    color: #FF5A30;
+}
+
+.LogoText h6 {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #424551;
+}
+
+.LogoText p {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #1E212C;
+}
+
+
+@media (max-width: 992px) {
+
+   header .menu {
+        display: block;
+        font-size: 26px;
+        cursor: pointer;
+        color: #333;
+        z-index: 1001;
+        position: relative;
+    }
+
+    /* Прячем меню по умолчанию */
+    nav {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Когда есть класс menu-open на body — показываем меню */
+    body.menu-open nav {
+        display: block;
+        animation: slideDown 0.3s ease;
+    }
+
+    /* Анимация появления */
+    @keyframes slideDown {
+        from {
+            transform: translateY(-15px);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+}
+
+
+
+
+.menu {
+    display: none;
+}

@@ -1,0 +1,1680 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+
+.section1 {
+    background-image: url(./b.jpg);
+}
+
+.HeroText {
+    padding-top: 220px;
+}
+
+.HeroText h1 {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 130%;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.HeroText span {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 130%;
+    letter-spacing: 1px;
+    color: #FF5A30;
+}
+
+.HeroText p {
+    margin-top: 30px;
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: white;
+}
+
+.btn1 {
+    width: 290px;
+    height: 52px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 4px;
+    padding-right: 40px;
+    padding-left: 40px;
+    border-width: 1px;
+    border: 1px solid white;
+    background-color: inherit;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 16px;
+    color: white;
+    line-height: 52px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    transition: 1s;
+    margin-top: 60px;
+}
+
+.btn1:hover {
+    background-color: #FF5A30;
+    color: white;
+    border: none;
+}
+
+.btn2:hover {
+    background-color: #FF5A30;
+    color: white;
+    border: none;
+}
+
+.btn2 {
+    margin-top: 60px;
+    width: 240px;
+    height: 52px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 4px;
+    padding-right: 40px;
+    padding-left: 40px;
+    border: 1px solid white;
+    background-color: inherit;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    color: white;
+    line-height: 52px;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    transition: 1s;
+    margin-left: 20px;
+}
+
+.pager {
+    margin-top: 180px;
+    padding-bottom: 132px;
+    display: flex;
+    gap: 60px;
+}
+
+.page {
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    position: relative;
+    cursor: pointer;
+    padding-bottom: 5px;
+}
+
+.page::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: white;
+    transition: width 0.3s;
+}
+
+.page:hover::after {
+    width: 100%;
+}
+
+
+
+.border {
+    width: 178px;
+    height: 0px;
+    opacity: 1;
+    border-width: 2px;
+    background-color: white;
+}
+
+.boxLeft {
+    width: 48px;
+    height: 48px;
+    opacity: 0.5;
+    top: 562px;
+    left: 32px;
+    background: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #b2b2b2;
+    position: absolute;
+    transition: 1s;
+
+}
+
+.boxLeft i {
+    color: #424551;
+}
+
+.boxRight {
+    width: 48px;
+    height: 48px;
+    opacity: 0.5;
+    top: 562px;
+    left: 1450px;
+    background: #b2b2b2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    position: absolute;
+}
+
+.boxRight i {
+    color: #424551;
+}
+
+
+.boxLeft:hover {
+    background-color: white;
+}
+
+.boxRight:hover {
+    background-color: white;
+}
+
+
+.q {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #1E212C;
+    margin-top: 120px;
+}
+
+
+
+.w {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #787A80;
+    margin-top: 25px;
+}
+
+
+
+
+.mediaBackground {
+    width: 100%;
+    height: 100%;
+    top: 1371px;
+    left: 345px;
+    border-radius: 4px;
+}
+
+.mediaBackground video {
+    margin-top: 25px;
+    width: 100%;
+    height: 100%;
+    top: 1371px;
+    left: 345px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.e {
+    font-family: Ubuntu;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #1E212C;
+    margin-top: 180px;
+    font-size: 50px;
+}
+
+.r {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #787A80;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.miniCard1 img {
+    margin: 0 auto;
+    display: block;
+}
+
+
+
+.miniCard1 h5 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.miniCard1 p {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.miniCard1 {
+    width: 285px;
+    height: 188px;
+    opacity: 1;
+
+}
+
+
+.MiniComments {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+
+.Box h2 {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: black;
+    padding-top: 50px;
+    padding-bottom: 35px;
+}
+
+.dfInput {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.InputText h3 {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #424551;
+}
+
+.InputText input {
+    width: 260px;
+    height: 44px;
+    opacity: 1;
+    top: 29px;
+    border-radius: 4px;
+    border-width: 1px;
+    border: 1px solid #D7DADD;
+    background: #F4F5F6;
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #9A9CA5;
+}
+
+
+.Box {
+    width: 1230px;
+    height: 243px;
+    opacity: 1;
+    top: 2530px;
+    left: 345px;
+    border-radius: 4px;
+    background-color: white;
+    margin-top: 120px;
+    box-shadow: 20px 4px 4px -4px #1E212C08;
+
+    box-shadow: 20px 12px 10px -6px #9A9CA50A;
+
+    box-shadow: 20px 30px 24px -10px #9A9CA50D;
+
+    box-shadow: 20px 80px 80px -20px #9A9CA514;
+
+}
+
+
+
+.btn1221 {
+    width: 104px;
+    height: 44px;
+    opacity: 1;
+    top: 2681px;
+    left: 1411px;
+    border-radius: 4px;
+    padding-right: 32px;
+    padding-left: 32px;
+    gap: 10px;
+    background-color: #FF5A30;
+    border: none;
+    color: white;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 44px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    margin-right: 25px;
+}
+
+.section5 h1 {
+    margin-top: 250px;
+    margin-bottom: 25px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: black;
+}
+
+.section5 p {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #787A80;
+}
+
+
+
+
+.MiniMiniBox {
+    width: 285px;
+    height: 285px;
+    position: relative;
+    border-radius: 4px;
+    border: 1px solid #E5E8ED;
+    background: #FFFFFF;
+    overflow: hidden;
+
+    box-shadow:
+        0px 4px 4px -4px rgba(30, 33, 44, 0.03),
+        0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+        0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+        0px 80px 80px -20px rgba(154, 156, 165, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.MiniMiniBox::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./h.jpg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 2s ease;
+    z-index: 0;
+}
+
+.MiniMiniBox:hover::after {
+    opacity: 1;
+}
+
+.MiniMiniBox i,
+.MiniMiniBox h3 {
+    position: relative;
+    z-index: 1;
+    transition: color 1s ease;
+}
+
+.MiniMiniBox h3 {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: #1E212C;
+    margin-top: 25px;
+}
+
+.MiniMiniBox i {
+    font-size: 50px;
+    color: #FF5A30;
+}
+
+.MiniMiniBox:hover i,
+.MiniMiniBox:hover h3 {
+    color: #FFFFFF;
+}
+
+.MiniMiniBox1 {
+    width: 285px;
+    height: 285px;
+    position: relative;
+    border-radius: 4px;
+    border: 1px solid #E5E8ED;
+    background: #FFFFFF;
+    overflow: hidden;
+
+    box-shadow:
+        0px 4px 4px -4px rgba(30, 33, 44, 0.03),
+        0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+        0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+        0px 80px 80px -20px rgba(154, 156, 165, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.MiniMiniBox1::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./i.jpg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 2s ease;
+    z-index: 0;
+}
+
+.MiniMiniBox1:hover::after {
+    opacity: 1;
+}
+
+.MiniMiniBox1 i,
+.MiniMiniBox1 h3 {
+    position: relative;
+    z-index: 1;
+    transition: color 1s ease;
+}
+
+.MiniMiniBox1 h3 {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: #1E212C;
+    margin-top: 25px;
+}
+
+.MiniMiniBox1 i {
+    font-size: 50px;
+    color: #FF5A30;
+}
+
+.MiniMiniBox1:hover i,
+.MiniMiniBox1:hover h3 {
+    color: #FFFFFF;
+}
+
+.MiniMiniBox2 {
+    width: 285px;
+    height: 285px;
+    position: relative;
+    border-radius: 4px;
+    border: 1px solid #E5E8ED;
+    background: #FFFFFF;
+    overflow: hidden;
+
+    box-shadow:
+        0px 4px 4px -4px rgba(30, 33, 44, 0.03),
+        0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+        0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+        0px 80px 80px -20px rgba(154, 156, 165, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.MiniMiniBox2::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./k.jpg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 2s ease;
+    z-index: 0;
+}
+
+.MiniMiniBox2:hover::after {
+    opacity: 1;
+}
+
+.MiniMiniBox2 i,
+.MiniMiniBox2 h3 {
+    position: relative;
+    z-index: 1;
+    transition: color 1s ease;
+}
+
+.MiniMiniBox2 h3 {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: #1E212C;
+    margin-top: 25px;
+}
+
+.MiniMiniBox2 i {
+    font-size: 50px;
+    color: #FF5A30;
+}
+
+.MiniMiniBox2:hover i,
+.MiniMiniBox2:hover h3 {
+    color: #FFFFFF;
+}
+
+.MiniMiniBox3 {
+    width: 285px;
+    height: 285px;
+    position: relative;
+    border-radius: 4px;
+    border: 1px solid #E5E8ED;
+    background: #FFFFFF;
+    overflow: hidden;
+
+    box-shadow:
+        0px 4px 4px -4px rgba(30, 33, 44, 0.03),
+        0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+        0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+        0px 80px 80px -20px rgba(154, 156, 165, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.MiniMiniBox3::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./g.jpg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 2s ease;
+    z-index: 0;
+}
+
+.MiniMiniBox3:hover::after {
+    opacity: 1;
+}
+
+.MiniMiniBox3 i,
+.MiniMiniBox3 h3 {
+    position: relative;
+    z-index: 1;
+    transition: color 1s ease;
+}
+
+.MiniMiniBox3 h3 {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    text-align: center;
+    color: #1E212C;
+    margin-top: 25px;
+}
+
+.MiniMiniBox3 i {
+    font-size: 50px;
+    color: #FF5A30;
+}
+
+.MiniMiniBox3:hover i,
+.MiniMiniBox3:hover h3 {
+    color: #FFFFFF;
+}
+
+
+
+
+.MiniMiniBoxes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 80px;
+}
+
+.dfBottom h2 {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: black;
+}
+
+.dfBottom {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.btn4 {
+    width: 220px;
+    height: 52px;
+    opacity: 1;
+    border-radius: 4px;
+    gap: 10px;
+    padding-right: 40px;
+    padding-left: 40px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 52px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: black;
+    border: 1px solid black;
+    background-color: inherit;
+    transition: 1s;
+}
+
+.btn4:hover {
+    background-color: #FF5A30;
+    color: white;
+    border: none;
+}
+
+
+.section6 {
+    margin-top: 150px;
+}
+
+
+
+.section6 .r {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-align: left;
+    color: black;
+}
+
+.CardBola123321 {
+    width: 390px;
+    height: 440px;
+    border-radius: 4px;
+    background: #FFFFFF;
+    overflow: hidden;
+    position: relative;
+
+    box-shadow:
+        0px 4px 4px -4px rgba(30, 33, 44, 0.03),
+        0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+        0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+        0px 80px 80px -20px rgba(154, 156, 165, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.CardBola123321 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.CardBola123321 h3 {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    margin: 15px 0 5px;
+    color: #1E212C;
+}
+
+.CardBola123321 p {
+    font-size: 14px;
+    color: #9A9CA5;
+    margin-bottom: 20px;
+}
+
+.btn5 {
+    font-family: Ubuntu, sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 44px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #FF5A30;
+    border: 1px solid #FF5A30;
+    width: 190px;
+    height: 44px;
+    border-radius: 4px;
+    background-color: inherit;
+    transition: all 0.5s ease;
+    cursor: pointer;
+
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    position: absolute;
+    bottom: 20px;
+}
+
+.CardBola123321:hover .btn5 {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.btn5:hover {
+    background-color: #FF5A30;
+    color: white;
+    border: none;
+}
+
+
+.CardOta123321 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+
+.btn6 {
+    width: 245px;
+    height: 52px;
+    opacity: 1;
+    border-radius: 4px;
+    gap: 10px;
+    padding-right: 40px;
+    padding-left: 40px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 52px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: black;
+    border: 1px solid black;
+    background-color: inherit;
+    transition: 1s;
+}
+
+.btn6:hover {
+    background-color: #FF5A30;
+    color: white;
+    border: none;
+}
+
+
+
+.section7 {
+    padding-top: 200px;
+}
+
+
+.section7 .t {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: black;
+}
+
+
+.LogosDf {
+    display: flex;
+    gap: 105px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.LogosDf img {
+    width: 100px;
+    filter: grayscale(100%);
+    transition: filter 0.5s ease;
+    cursor: pointer;
+}
+
+.LogosDf img:hover {
+    filter: grayscale(0%);
+}
+
+
+.heroText123321 h1 {
+    margin-top: 170px;
+    margin-bottom: 60px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: black;
+}
+
+.heroText123321 p {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+}
+
+.heroText123321 h6 {
+    margin-bottom: 6px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #1E212C;
+}
+
+.heroText123321 span {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #787A80;
+}
+
+.Display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 150px;
+}
+
+.progress-circle {
+    width: 150px;
+    height: 150px;
+    position: relative;
+}
+
+svg {
+    transform: rotate(-90deg);
+}
+
+circle {
+    fill: none;
+    stroke-width: 10;
+    stroke-linecap: round;
+}
+
+.bg {
+    stroke: #ddd;
+}
+
+.progress {
+    stroke: orange;
+    stroke-dasharray: 440;
+    /* длина окружности */
+    stroke-dashoffset: 440;
+    transition: stroke-dashoffset 0.3s linear;
+}
+
+.percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+.y {
+    margin-top: 150px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: black;
+}
+
+
+.my-circle-progress {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+.my-circle-progress svg {
+    transform: rotate(-90deg);
+}
+
+.my-circle-progress circle {
+    fill: none;
+    stroke-width: 10;
+    stroke-linecap: round;
+}
+
+.my-circle-progress .bg {
+    stroke: #f0f0f0;
+}
+
+.my-circle-progress .progress {
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+}
+
+.my-circle-progress .number {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d1f27;
+}
+
+
+.DfCircle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 100px;
+}
+
+
+.dfText {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+
+.section9 .u {
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: black;
+    margin-top: 25px;
+}
+
+
+.NewsCard h4 {
+    margin-top: 25px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #1E212C;
+    transition: 1s;
+}
+
+.NewsCard h4:hover {
+    color: #FF5A30;
+    font-size: 22px;
+}
+
+.NewsCard {
+    width: 705px;
+    height: 540px;
+    top: 6276px;
+    left: 345px;
+    opacity: 1;
+    border-radius: 4px;
+    box-shadow: 0px 4px 4px -4px #1E212C08;
+
+    box-shadow: 0px 12px 10px -6px #9A9CA50A;
+
+    box-shadow: 0px 30px 24px -10px #9A9CA50D;
+
+    box-shadow: 0px 80px 80px -20px #9A9CA514;
+}
+
+
+.NewsCard h5 {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #787A80;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.NewsCard2 h4 {
+    margin-top: 25px;
+    font-family: Ubuntu;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #1E212C;
+    transition: 1s;
+}
+
+.NewsCard2 h4:hover {
+    color: #FF5A30;
+    font-size: 22px;
+}
+
+
+
+
+.NewsCard2 h5 {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #787A80;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.NewsCard p {
+    font-family: Ubuntu;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+}
+
+.NewsCard2 {
+    width: 495px;
+    height: 255px;
+    top: 6276px;
+    left: 1080px;
+    opacity: 1;
+    border-radius: 4px;
+    background: #FFFFFF;
+    box-shadow: 0px 4px 4px -4px #1E212C0D;
+
+    box-shadow: 0px 12px 10px -6px #9A9CA514;
+
+    box-shadow: 0px 30px 24px -10px #9A9CA51A;
+
+    box-shadow: 0px 80px 80px -20px #9A9CA529;
+
+}
+
+
+
+.News {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 150px;
+}
+
+
+.section10 {
+    margin-top: 100px;
+    background-image: url("./z.jpg");
+    padding: 100px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.form-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    margin-left: 800px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #ff5722;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.checkbox input {
+    width: 18px;
+    height: 18px;
+}
+
+.btn {
+    background: #f75c25;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: #e64a19;
+    transform: scale(1.05);
+}
+
+
+
+.footer {
+    background-color: #2b2c34;
+    padding: 50px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 30px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #ff5e2b;
+}
+
+.footer-text {
+    font-size: 14px;
+    margin: 15px 0;
+    line-height: 1.6;
+    max-width: 400px;
+    color: white;
+}
+
+.social-icons i {
+    font-size: 18px;
+    margin-right: 10px;
+    color: #bfbfbf;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.social-icons i:hover {
+    color: #ff5e2b;
+}
+
+.footer-right h3 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.subscribe-form {
+    display: flex;
+    max-width: 350px;
+    color: white;
+}
+
+.subscribe-form input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.subscribe-form button {
+    background-color: #ff5e2b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.subscribe-note {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #bbb;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    color: white;
+}
+
+.footer-links div {
+    min-width: 180px;
+}
+
+.footer-links h4 {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.footer-links a {
+    display: block;
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+.footer-links a:hover {
+    color: #ff5e2b;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: white;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+.heart {
+    color: #ff5e2b;
+}
+
+.go-top {
+    background-color: #ff5e2b;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+.go-top i {
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.HeroText h1,
+.HeroText span {
+    font-size: clamp(32px, 6vw, 72px);
+    line-height: 1.25;
+}
+
+.HeroText p {
+    font-size: clamp(14px, 2.2vw, 20px);
+}
+
+.section1 {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 1280px) {
+
+    .boxLeft,
+    .boxRight {
+        display: none;
+    }
+}
+
+@media (max-width: 992px) {
+
+    .HeroText {
+        padding-top: 140px;
+    }
+
+    .pager {
+        gap: 24px;
+    }
+
+    .btn1,
+    .btn2 {
+        width: auto;
+        min-width: 200px;
+    }
+
+    .MiniComments {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(180px, 1fr));
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .MiniMiniBoxes,
+    .CardOta123321,
+    .DfCircle {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(240px, 1fr));
+        gap: 20px;
+    }
+
+    .Display {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .LogosDf {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .form-container {
+        margin: 0 auto;
+        max-width: 520px;
+        width: 100%;
+    }
+
+    .my-circle-progress {
+        transform: scale(0.9);
+        transform-origin: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .HeroText {
+        padding-top: 100px;
+    }
+
+    .HeroText h1,
+    .HeroText span {
+        letter-spacing: .5px;
+    }
+
+    .pager {
+        display: none;
+    }
+
+    .btn1,
+    .btn2 {
+        display: block;
+        width: 100%;
+        max-width: 360px;
+        margin-left: 0;
+    }
+
+    .btn2 {
+        margin-top: 14px;
+    }
+
+    .MiniComments {
+        grid-template-columns: repeat(2, minmax(160px, 1fr));
+        gap: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .dfInput {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .InputText input {
+        width: 100%;
+    }
+
+    .Box {
+        height: auto;
+        padding: 0 16px 24px;
+        width: 390px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .dfBottom{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .MiniMiniBoxes,
+    .CardOta123321,
+    .DfCircle {
+        grid-template-columns: 1fr;
+    }
+
+    .section6 .r,
+    .dfBottom {
+        text-align: center;
+        justify-content: center;
+    }
+    .heroText123321 h1 {
+        margin-top: 60px;
+        margin-bottom: 24px;
+    }
+
+    .my-circle-progress {
+        transform: scale(0.8);
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+    .LogosDf{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .DfCircle{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    
+}
+
+@media (max-width: 576px) {
+    .HeroText {
+        padding-top: 80px;
+    }
+
+    .HeroText p {
+        margin-top: 16px;
+    }
+
+    .dfText {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .LogosDf {
+        gap: 24px;
+    }
+
+    .btn4,
+    .btn6 {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .CardBola123321 {
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .my-circle-progress {
+        transform: scale(0.72);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+@media (hover: none) {
+
+    .MiniMiniBox:hover i,
+    .MiniMiniBox:hover h3,
+    .MiniMiniBox1:hover i,
+    .MiniMiniBox1:hover h3,
+    .MiniMiniBox2:hover i,
+    .MiniMiniBox2:hover h3,
+    .MiniMiniBox3:hover i,
+    .MiniMiniBox3:hover h3 {
+        color: inherit;
+    }
+
+    .MiniMiniBox:hover::after,
+    .MiniMiniBox1:hover::after,
+    .MiniMiniBox2:hover::after,
+    .MiniMiniBox3:hover::after {
+        opacity: .6;
+    }
+}

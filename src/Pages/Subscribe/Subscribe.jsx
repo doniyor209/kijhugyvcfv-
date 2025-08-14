@@ -1,0 +1,11 @@
+import './subscribe.css'
+
+function Subscribe() {
+    return (
+        <div>
+
+        </div>
+    )
+}
+
+export default Subscribe
